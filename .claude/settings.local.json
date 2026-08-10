@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:priglasiabakirova.tilda.ws)",
+      "Bash(pip3 install:*)",
+      "Bash(yt-dlp:*)"
+    ]
+  }
+}
